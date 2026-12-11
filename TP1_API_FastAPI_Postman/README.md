@@ -108,8 +108,9 @@ Pour la connexion refusée, j'ai arrêté Uvicorn puis relancé un GET : Postman
 **5. Captures et code.** Les captures sont dans `captures/` :
 
 - `swagger_7_endpoints.jpg` : Swagger avec les sept endpoints
+- `postman_get_200.png` : la liste des étudiants dans Postman (200 OK), la même que dans Swagger
 - `postman_201.png` : l'inscription de Carole avec la réponse 201 Created
-- `postman_422.png` : un POST invalide avec la réponse 422
+- `postman_422.png` : `GET /students/abc` avec la réponse 422, car l'identifiant n'est pas un entier
 - `postman_tests.png` : les tests automatiques réussis sur la liste des étudiants
 
 Le code demandé est dans `backend/main.py` et `students/models.py`.
