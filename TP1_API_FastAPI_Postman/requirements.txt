@@ -1,0 +1,4 @@
+django
+fastapi
+uvicorn
+pydantic>=2,<3

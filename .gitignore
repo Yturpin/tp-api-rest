@@ -1,0 +1,13 @@
+# Environnement Python
+.venv/
+__pycache__/
+*.pyc
+
+# Base SQLite locale (recréée avec python manage.py migrate)
+*.sqlite3
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Système
+.DS_Store
